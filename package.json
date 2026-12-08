@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@babel/cli": "^7.18.10",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.18.10",
     "@babel/preset-env": "^7.18.10",
     "babel-loader": "^8.2.5",
